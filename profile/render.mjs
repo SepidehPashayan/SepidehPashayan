@@ -448,7 +448,7 @@ function renderLinkCard(mode, link, idx) {
 function renderFooter(mode) {
   const t = config.theme[mode];
   let bar = '';
-  for (let i = 0; i < 36; i++) {
+  for (let i = 0; i < 28; i++) {
     const delay = (i * 0.045).toFixed(2);
     const shade = t.squares[Math.min(4, 1 + Math.floor(i / 9))];
     bar += `<rect class="sq" style="animation-delay:${delay}s" x="${310 + i * 16}" y="30" width="12" height="18" rx="3" fill="${shade}"/>`;
