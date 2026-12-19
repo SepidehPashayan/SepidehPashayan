@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="185" viewBox="0 0 630 185" role="img" aria-label="spendwise-razor-pages">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes sqPop {
+      0% { opacity: 0.12; transform: scale(0.6); }
+      10% { opacity: 1; transform: scale(1); }
+      86% { opacity: 1; transform: scale(1); }
+      94% { opacity: 0.12; transform: scale(0.6); }
+      100% { opacity: 0.12; transform: scale(0.6); }
+    }
+    @keyframes fadePop {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      86% { opacity: 1; }
+      94% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 12s infinite ease-in-out; }
+    .tile { animation: fadePop 12s infinite ease-in-out; }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .tile, .anim { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="628" height="183" rx="14" fill="#0B121E" stroke="#1D2E4A" stroke-width="2"/>
+  
+  
+    <rect x="32" y="28" width="14" height="14" rx="3" fill="#3B82F6"/>
+    <text x="56" y="41" font-size="18" font-weight="700" fill="#93C5FD">spendwise-razor-pages</text>
+    <text x="32" y="78" font-size="14" fill="#F0F6FC">Personal expense manager built with ASP.NET Core Razor Pages and JSO</text>
+    <text x="32" y="100" font-size="14" fill="#F0F6FC">N storage.</text>
+    <circle cx="545" cy="36" r="6" fill="#178600"/>
+    <text x="558" y="41" font-size="13" fill="#8BA3C7">C#</text>
+    
+      <g class="tile" style="animation-delay:0.15s">
+        <rect x="32" y="138" width="71" height="24" rx="5" fill="#1E3A6E"/>
+        <text x="67.5" y="154" text-anchor="middle" font-size="12" font-weight="600" fill="#F0F6FC">.NET 8</text>
+      </g>
+      <g class="tile" style="animation-delay:0.25s">
+        <rect x="113" y="138" width="113.5" height="24" rx="5" fill="#1E3A6E"/>
+        <text x="169.75" y="154" text-anchor="middle" font-size="12" font-weight="600" fill="#F0F6FC">Razor Pages</text>
+      </g>
+      <g class="tile" style="animation-delay:0.35s">
+        <rect x="236.5" y="138" width="79.5" height="24" rx="5" fill="#1E3A6E"/>
+        <text x="276.25" y="154" text-anchor="middle" font-size="12" font-weight="600" fill="#F0F6FC">Finance</text>
+      </g>
+  
+</svg>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="About git log">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes sqPop {
+      0% { opacity: 0.12; transform: scale(0.6); }
+      10% { opacity: 1; transform: scale(1); }
+      86% { opacity: 1; transform: scale(1); }
+      94% { opacity: 0.12; transform: scale(0.6); }
+      100% { opacity: 0.12; transform: scale(0.6); }
+    }
+    @keyframes fadePop {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      86% { opacity: 1; }
+      94% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 12s infinite ease-in-out; }
+    .tile { animation: fadePop 12s infinite ease-in-out; }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .tile, .anim { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    }
+    
+    @keyframes drawLine {
+      0% { stroke-dashoffset: 180; }
+      18% { stroke-dashoffset: 0; }
+      88% { stroke-dashoffset: 0; }
+      96% { stroke-dashoffset: 180; }
+      100% { stroke-dashoffset: 180; }
+    }
+  </style>
+  <rect x="1" y="1" width="1278" height="298" rx="14" fill="#0B121E" stroke="#1D2E4A" stroke-width="2"/>
+  
+  
+    <text x="44" y="46" font-size="16" font-weight="700" fill="#8BA3C7">$ git log --graph --oneline</text>
+    <line x1="60" y1="88" x2="60" y2="255" stroke="#2563EB" stroke-width="3" stroke-dasharray="180" class="anim" style="animation: drawLine 12s infinite ease-in-out"/>
+    
+      <g class="tile" style="animation-delay:0.00s">
+        <rect x="52" y="79" width="16" height="16" rx="4" fill="#93C5FD"/>
+        <text x="86" y="92" font-size="14" font-weight="700" fill="#3B82F6">* 259ed49</text>
+        <text x="205" y="92" font-size="14" font-weight="700" fill="#3B82F6">(HEAD -&gt; main)</text>
+        <text x="345" y="92" font-size="15" fill="#F0F6FC">feat(belladonna): building academic reading &amp; research library web app</text>
+        <text x="1235" y="92" text-anchor="end" font-size="13" fill="#8BA3C7">2026-12</text>
+      </g>
+      <g class="tile" style="animation-delay:0.35s">
+        <rect x="52" y="133" width="16" height="16" rx="4" fill="#3B82F6"/>
+        <text x="86" y="146" font-size="14" font-weight="700" fill="#3B82F6">* a47bac5</text>
+        
+        <text x="205" y="146" font-size="15" fill="#F0F6FC">feat(spendwise): shipped ASP.NET Core Razor Pages expense manager</text>
+        <text x="1235" y="146" text-anchor="end" font-size="13" fill="#8BA3C7">2026-11</text>
+      </g>
+      <g class="tile" style="animation-delay:0.70s">
+        <rect x="52" y="187" width="16" height="16" rx="4" fill="#3B82F6"/>
+        <text x="86" y="200" font-size="14" font-weight="700" fill="#3B82F6">* 0d35c64</text>
+        
+        <text x="205" y="200" font-size="15" fill="#F0F6FC">ml(cardiac-risk): Decision Tree pipeline hitting 89.47% test accuracy</text>
+        <text x="1235" y="200" text-anchor="end" font-size="13" fill="#8BA3C7">2026-04</text>
+      </g>
+      <g class="tile" style="animation-delay:1.05s">
+        <rect x="52" y="241" width="16" height="16" rx="4" fill="#3B82F6"/>
+        <text x="86" y="254" font-size="14" font-weight="700" fill="#3B82F6">* 343ec82</text>
+        
+        <text x="205" y="254" font-size="15" fill="#F0F6FC">init: started Computer Engineering at Qom University of Technology</text>
+        <text x="1235" y="254" text-anchor="end" font-size="13" fill="#8BA3C7">2024-09</text>
+      </g>
+  
+</svg>

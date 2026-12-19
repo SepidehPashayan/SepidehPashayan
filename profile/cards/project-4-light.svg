@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="185" viewBox="0 0 630 185" role="img" aria-label="Car-vs-Bike-Classifier-SVM">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes sqPop {
+      0% { opacity: 0.12; transform: scale(0.6); }
+      10% { opacity: 1; transform: scale(1); }
+      86% { opacity: 1; transform: scale(1); }
+      94% { opacity: 0.12; transform: scale(0.6); }
+      100% { opacity: 0.12; transform: scale(0.6); }
+    }
+    @keyframes fadePop {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      86% { opacity: 1; }
+      94% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 12s infinite ease-in-out; }
+    .tile { animation: fadePop 12s infinite ease-in-out; }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .tile, .anim { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="628" height="183" rx="14" fill="#F0F6FC" stroke="#C8DDF4" stroke-width="2"/>
+  
+  
+    <rect x="32" y="28" width="14" height="14" rx="3" fill="#2563EB"/>
+    <text x="56" y="41" font-size="18" font-weight="700" fill="#1D4ED8">Car-vs-Bike-Classifier-SVM</text>
+    <text x="32" y="78" font-size="14" fill="#0A192F">Binary image classifier using SVM in scikit-learn (83.6% test accura</text>
+    <text x="32" y="100" font-size="14" fill="#0A192F">cy vs KNN).</text>
+    <circle cx="545" cy="36" r="6" fill="#3572A5"/>
+    <text x="558" y="41" font-size="13" fill="#4A658A">Python</text>
+    
+      <g class="tile" style="animation-delay:0.45s">
+        <rect x="32" y="138" width="45.5" height="24" rx="5" fill="#B6D4F4"/>
+        <text x="54.75" y="154" text-anchor="middle" font-size="12" font-weight="600" fill="#0A192F">SVM</text>
+      </g>
+      <g class="tile" style="animation-delay:0.55s">
+        <rect x="87.5" y="138" width="147.5" height="24" rx="5" fill="#B6D4F4"/>
+        <text x="161.25" y="154" text-anchor="middle" font-size="12" font-weight="600" fill="#0A192F">Computer Vision</text>
+      </g>
+      <g class="tile" style="animation-delay:0.65s">
+        <rect x="245" y="138" width="122" height="24" rx="5" fill="#B6D4F4"/>
+        <text x="306" y="154" text-anchor="middle" font-size="12" font-weight="600" fill="#0A192F">scikit-learn</text>
+      </g>
+  
+</svg>

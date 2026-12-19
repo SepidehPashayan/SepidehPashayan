@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="68" viewBox="0 0 295 68" role="img" aria-label="LinkedIn">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes sqPop {
+      0% { opacity: 0.12; transform: scale(0.6); }
+      10% { opacity: 1; transform: scale(1); }
+      86% { opacity: 1; transform: scale(1); }
+      94% { opacity: 0.12; transform: scale(0.6); }
+      100% { opacity: 0.12; transform: scale(0.6); }
+    }
+    @keyframes fadePop {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      86% { opacity: 1; }
+      94% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 12s infinite ease-in-out; }
+    .tile { animation: fadePop 12s infinite ease-in-out; }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .tile, .anim { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="293" height="66" rx="14" fill="#0B121E" stroke="#1D2E4A" stroke-width="2"/>
+  
+  
+    <svg class="tile" style="animation-delay:0.12s" x="36" y="22" width="24" height="24" viewBox="0 0 24 24">
+      <path d="M4 4h16v16H4V4zm3 4v8h2v-3h2v3h2V8h-2v3H9V8H7zm8 0v8h2V8h-2z" fill="#93C5FD"/>
+    </svg>
+    <text x="82" y="41" font-size="17" font-weight="700" fill="#F0F6FC">LinkedIn</text>
+  
+</svg>

@@ -1,89 +1,91 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=240&section=header&text=Sepideh%20Pashayan&fontSize=62&fontAlignY=36&desc=Computer%20Engineering%20student%20%C2%B7%20Aspiring%20AI%20Product%20Engineer&descAlignY=58&descSize=19&animation=fadeIn)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <img src="profile/cards/header-light.svg" alt="SEPIDEH - Computer Engineering Student · Aspiring AI Product Engineer" width="100%">
+</picture>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7C5CFF&center=true&vCenter=true&width=700&lines=Backend+%2B+ML+%2B+product+thinking;Turning+data+into+products+people+love;Reader+of+books.+Wanderer+of+forests.;From+Persia+to+tomorrow+%F0%9F%8C%BF)](https://git.io/typing-svg)
+<br/>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <img src="profile/cards/about-light.svg" alt="Git log timeline" width="100%">
+</picture>
 
----
+<br/>
 
-## 🌸 About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <img src="profile/cards/stack-light.svg" alt="Tech Stack" width="100%">
+</picture>
 
-**Computer Engineering student** at Qom University of Technology.
+<br/>
 
-Aiming to become an **AI Product Engineer**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <img src="profile/cards/stats-light.svg" alt="GitHub Stats" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <img src="profile/cards/languages-light.svg" alt="Languages Breakdown" width="49%">
+</picture>
 
----
+<br/>
 
-## 🛠️ Tech I work with
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <img src="profile/cards/streak-light.svg" alt="Contribution Streak" width="100%">
+</picture>
 
-**Languages**
+<br/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
+  <img src="profile/cards/projects-heading-light.svg" alt="Featured Projects" width="100%">
+</picture>
 
-**Backend & APIs**
+<a href="https://github.com/SepidehPashayan/Belladonna"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+  <img src="profile/cards/project-1-light.svg" alt="Belladonna" width="49%">
+</picture></a>
+<a href="https://github.com/SepidehPashayan/spendwise-razor-pages"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+  <img src="profile/cards/project-2-light.svg" alt="spendwise-razor-pages" width="49%">
+</picture></a>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+<a href="https://github.com/SepidehPashayan/Cardiac-Risk-Prediction-DecisionTree"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <img src="profile/cards/project-3-light.svg" alt="Cardiac-Risk-Prediction-DecisionTree" width="49%">
+</picture></a>
+<a href="https://github.com/SepidehPashayan/Car-vs-Bike-Classifier-SVM"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+  <img src="profile/cards/project-4-light.svg" alt="Car-vs-Bike-Classifier-SVM" width="49%">
+</picture></a>
 
-**Machine learning & data**
+<br/>
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+<a href="https://github.com/SepidehPashayan"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
+  <img src="profile/cards/link-1-light.svg" alt="GitHub" width="23%">
+</picture></a>
+<a href="https://www.linkedin.com/in/sepideh-pashayan"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
+  <img src="profile/cards/link-2-light.svg" alt="LinkedIn" width="23%">
+</picture></a>
+<a href="mailto:pashayan.sepideh@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
+  <img src="profile/cards/link-3-light.svg" alt="Email" width="23%">
+</picture></a>
+<a href="https://github.com/SepidehPashayan/Belladonna"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
+  <img src="profile/cards/link-4-light.svg" alt="Belladonna" width="23%">
+</picture></a>
 
-**Networking, bots & visualization**
+<br/>
 
-![Mininet](https://img.shields.io/badge/Mininet-SDN-0A7E8C?style=for-the-badge)
-![Ryu](https://img.shields.io/badge/Ryu-Controller-6C3FC5?style=for-the-badge)
-![Telegram Bots](https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-3C873A?style=for-the-badge&logo=python&logoColor=white)
-![SVG](https://img.shields.io/badge/SVG-FFB13B?style=for-the-badge&logo=svg&logoColor=black)
-
-**Tools & deployment**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-
----
-
-## 🎸 Beyond code
-
-- 🎸 playing guitar
-- 🏀 playing basketball
-- 🐱 a cat person
-- 📚 a book lover
-- 🌲 a nature lover
-- 🏺 I love ancient Iranian history
-- 🏁 I'm into cars (muscle cars and European sport sedans)
-
----
-
-## 📫 Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sepideh-pashayan)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
-
----
-
-<div align="center">
-
-*"From Persia to tomorrow"* 🌿
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=110&section=footer)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <img src="profile/cards/footer-light.svg" alt="Everything up-to-date" width="100%">
+</picture>
 
 </div>

@@ -1,0 +1,210 @@
+{
+  "username": "SepidehPashayan",
+  "name": "SEPIDEH",
+  "role": "Computer Engineering Student \u00b7 Aspiring AI Product Engineer",
+  "location": "Tehran, Iran",
+  "about": [
+    {
+      "message": "feat(belladonna): building academic reading & research library web app",
+      "date": "2026-12"
+    },
+    {
+      "message": "feat(spendwise): shipped ASP.NET Core Razor Pages expense manager",
+      "date": "2026-11"
+    },
+    {
+      "message": "ml(cardiac-risk): Decision Tree pipeline hitting 89.47% test accuracy",
+      "date": "2026-04"
+    },
+    {
+      "message": "init: started Computer Engineering at Qom University of Technology",
+      "date": "2024-09"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "slug": "python"
+    },
+    {
+      "name": "FastAPI",
+      "slug": "fastapi"
+    },
+    {
+      "name": "Flask",
+      "slug": "flask"
+    },
+    {
+      "name": "C#",
+      "slug": "csharp"
+    },
+    {
+      "name": ".NET",
+      "slug": "dotnet"
+    },
+    {
+      "name": "React",
+      "slug": "react"
+    },
+    {
+      "name": "JavaScript",
+      "slug": "javascript"
+    },
+    {
+      "name": "HTML5",
+      "slug": "html5"
+    },
+    {
+      "name": "CSS3",
+      "slug": "css"
+    },
+    {
+      "name": "scikit-learn",
+      "slug": "scikitlearn"
+    },
+    {
+      "name": "pandas",
+      "slug": "pandas"
+    },
+    {
+      "name": "NumPy",
+      "slug": "numpy"
+    },
+    {
+      "name": "Jupyter",
+      "slug": "jupyter"
+    },
+    {
+      "name": "Google Gemini",
+      "slug": "googlegemini"
+    },
+    {
+      "name": "PostgreSQL",
+      "slug": "postgresql"
+    },
+    {
+      "name": "Git",
+      "slug": "git"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Belladonna",
+      "url": "https://github.com/SepidehPashayan/Belladonna",
+      "description": "Academic reading & research library web app built with React and Vite (WIP).",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": [
+        "React",
+        "Vite",
+        "Research",
+        "WIP"
+      ]
+    },
+    {
+      "name": "spendwise-razor-pages",
+      "url": "https://github.com/SepidehPashayan/spendwise-razor-pages",
+      "description": "Personal expense manager built with ASP.NET Core Razor Pages and JSON storage.",
+      "language": "C#",
+      "languageColor": "#178600",
+      "tags": [
+        ".NET 8",
+        "Razor Pages",
+        "Finance"
+      ]
+    },
+    {
+      "name": "Cardiac-Risk-Prediction-DecisionTree",
+      "url": "https://github.com/SepidehPashayan/Cardiac-Risk-Prediction-DecisionTree",
+      "description": "Decision Tree ML pipeline predicting cardiac risk from hospital data (~89.5% acc).",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": [
+        "scikit-learn",
+        "pandas",
+        "Healthcare ML"
+      ]
+    },
+    {
+      "name": "Car-vs-Bike-Classifier-SVM",
+      "url": "https://github.com/SepidehPashayan/Car-vs-Bike-Classifier-SVM",
+      "description": "Binary image classifier using SVM in scikit-learn (83.6% test accuracy vs KNN).",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": [
+        "SVM",
+        "Computer Vision",
+        "scikit-learn"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "url": "https://github.com/SepidehPashayan"
+    },
+    {
+      "label": "LinkedIn",
+      "slug": "linkedin",
+      "url": "https://www.linkedin.com/in/sepideh-pashayan"
+    },
+    {
+      "label": "Email",
+      "slug": "gmail",
+      "url": "mailto:pashayan.sepideh@gmail.com"
+    },
+    {
+      "label": "Belladonna",
+      "slug": "react",
+      "url": "https://github.com/SepidehPashayan/Belladonna"
+    }
+  ],
+  "footerNote": "From Persia to tomorrow",
+  "theme": {
+    "light": {
+      "bg": "#F0F6FC",
+      "border": "#C8DDF4",
+      "text": "#0A192F",
+      "subtext": "#4A658A",
+      "squares": [
+        "#E1ECF8",
+        "#B6D4F4",
+        "#6BA5E7",
+        "#2563EB",
+        "#1D4ED8"
+      ],
+      "avatarShades": [
+        "#E1ECF8",
+        "#CBE0F8",
+        "#9EC5F2",
+        "#6BA5E7",
+        "#3B82F6",
+        "#2563EB",
+        "#1E3A8A"
+      ]
+    },
+    "dark": {
+      "bg": "#0B121E",
+      "border": "#1D2E4A",
+      "text": "#F0F6FC",
+      "subtext": "#8BA3C7",
+      "squares": [
+        "#132036",
+        "#1E3A6E",
+        "#2563EB",
+        "#3B82F6",
+        "#93C5FD"
+      ],
+      "avatarShades": [
+        "#132036",
+        "#1A2E52",
+        "#1E3A8A",
+        "#2563EB",
+        "#3B82F6",
+        "#60A5FA",
+        "#DBEAFE"
+      ]
+    }
+  }
+}

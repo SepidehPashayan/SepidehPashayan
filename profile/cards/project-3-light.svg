@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="185" viewBox="0 0 630 185" role="img" aria-label="Cardiac-Risk-Prediction-DecisionTree">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes sqPop {
+      0% { opacity: 0.12; transform: scale(0.6); }
+      10% { opacity: 1; transform: scale(1); }
+      86% { opacity: 1; transform: scale(1); }
+      94% { opacity: 0.12; transform: scale(0.6); }
+      100% { opacity: 0.12; transform: scale(0.6); }
+    }
+    @keyframes fadePop {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      86% { opacity: 1; }
+      94% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 12s infinite ease-in-out; }
+    .tile { animation: fadePop 12s infinite ease-in-out; }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .tile, .anim { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="628" height="183" rx="14" fill="#F0F6FC" stroke="#C8DDF4" stroke-width="2"/>
+  
+  
+    <rect x="32" y="28" width="14" height="14" rx="3" fill="#2563EB"/>
+    <text x="56" y="41" font-size="18" font-weight="700" fill="#1D4ED8">Cardiac-Risk-Prediction-DecisionTree</text>
+    <text x="32" y="78" font-size="14" fill="#0A192F">Decision Tree ML pipeline predicting cardiac risk from hospital data</text>
+    <text x="32" y="100" font-size="14" fill="#0A192F"> (~89.5% acc).</text>
+    <circle cx="545" cy="36" r="6" fill="#3572A5"/>
+    <text x="558" y="41" font-size="13" fill="#4A658A">Python</text>
+    
+      <g class="tile" style="animation-delay:0.30s">
+        <rect x="32" y="138" width="122" height="24" rx="5" fill="#B6D4F4"/>
+        <text x="93" y="154" text-anchor="middle" font-size="12" font-weight="600" fill="#0A192F">scikit-learn</text>
+      </g>
+      <g class="tile" style="animation-delay:0.40s">
+        <rect x="164" y="138" width="71" height="24" rx="5" fill="#B6D4F4"/>
+        <text x="199.5" y="154" text-anchor="middle" font-size="12" font-weight="600" fill="#0A192F">pandas</text>
+      </g>
+      <g class="tile" style="animation-delay:0.50s">
+        <rect x="245" y="138" width="130.5" height="24" rx="5" fill="#B6D4F4"/>
+        <text x="310.25" y="154" text-anchor="middle" font-size="12" font-weight="600" fill="#0A192F">Healthcare ML</text>
+      </g>
+  
+</svg>

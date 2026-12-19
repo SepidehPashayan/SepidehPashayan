@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="310" viewBox="0 0 630 310" role="img" aria-label="GitHub Stats">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes sqPop {
+      0% { opacity: 0.12; transform: scale(0.6); }
+      10% { opacity: 1; transform: scale(1); }
+      86% { opacity: 1; transform: scale(1); }
+      94% { opacity: 0.12; transform: scale(0.6); }
+      100% { opacity: 0.12; transform: scale(0.6); }
+    }
+    @keyframes fadePop {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      86% { opacity: 1; }
+      94% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 12s infinite ease-in-out; }
+    .tile { animation: fadePop 12s infinite ease-in-out; }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .tile, .anim { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="628" height="308" rx="14" fill="#0B121E" stroke="#1D2E4A" stroke-width="2"/>
+  <g transform="translate(512, 14)">
+         <rect width="102" height="22" rx="4" fill="#1E3A6E" stroke="#1D2E4A"/>
+         <text x="51" y="15" text-anchor="middle" font-size="11" fill="#8BA3C7">Sample data</text>
+       </g>
+  
+    <text x="32" y="42" font-size="16" font-weight="700" fill="#8BA3C7">GITHUB STATS (LOG SCALE)</text>
+    <rect class="sq" style="animation-delay:0.00s" x="61" y="248" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.06s" x="61" y="230" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.12s" x="61" y="212" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.18s" x="61" y="194" width="48" height="14" rx="3" fill="#2563EB"/><rect class="sq" style="animation-delay:0.24s" x="61" y="176" width="48" height="14" rx="3" fill="#2563EB"/><rect class="sq" style="animation-delay:0.30s" x="61" y="158" width="48" height="14" rx="3" fill="#3B82F6"/><rect class="sq" style="animation-delay:0.36s" x="61" y="140" width="48" height="14" rx="3" fill="#3B82F6"/><rect class="sq" style="animation-delay:0.42s" x="61" y="122" width="48" height="14" rx="3" fill="#3B82F6"/><rect class="sq" style="animation-delay:0.48s" x="61" y="104" width="48" height="14" rx="3" fill="#93C5FD"/>
+      <text x="85" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#F0F6FC">340</text>
+      <text x="85" y="284" text-anchor="middle" font-size="13" fill="#8BA3C7">Commits</text>
+    <rect class="sq" style="animation-delay:0.14s" x="173" y="248" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.20s" x="173" y="230" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.26s" x="173" y="212" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.32s" x="173" y="194" width="48" height="14" rx="3" fill="#2563EB"/><rect class="sq" style="animation-delay:0.38s" x="173" y="176" width="48" height="14" rx="3" fill="#2563EB"/>
+      <text x="197" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#F0F6FC">28</text>
+      <text x="197" y="284" text-anchor="middle" font-size="13" fill="#8BA3C7">PRs</text>
+    <rect class="sq" style="animation-delay:0.28s" x="285" y="248" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.34s" x="285" y="230" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.40s" x="285" y="212" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.46s" x="285" y="194" width="48" height="14" rx="3" fill="#2563EB"/>
+      <text x="309" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#F0F6FC">14</text>
+      <text x="309" y="284" text-anchor="middle" font-size="13" fill="#8BA3C7">Issues</text>
+    <rect class="sq" style="animation-delay:0.42s" x="397" y="248" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.48s" x="397" y="230" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.54s" x="397" y="212" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.60s" x="397" y="194" width="48" height="14" rx="3" fill="#2563EB"/><rect class="sq" style="animation-delay:0.66s" x="397" y="176" width="48" height="14" rx="3" fill="#2563EB"/>
+      <text x="421" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#F0F6FC">19</text>
+      <text x="421" y="284" text-anchor="middle" font-size="13" fill="#8BA3C7">Stars</text>
+    <rect class="sq" style="animation-delay:0.56s" x="509" y="248" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.62s" x="509" y="230" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.68s" x="509" y="212" width="48" height="14" rx="3" fill="#1E3A6E"/><rect class="sq" style="animation-delay:0.74s" x="509" y="194" width="48" height="14" rx="3" fill="#2563EB"/>
+      <text x="533" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#F0F6FC">16</text>
+      <text x="533" y="284" text-anchor="middle" font-size="13" fill="#8BA3C7">Repos</text>
+    
+  
+</svg>
