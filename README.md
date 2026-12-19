@@ -76,9 +76,9 @@
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
   <img src="profile/cards/link-3-light.svg" alt="Email" width="23%">
 </picture></a>
-<a href="https://github.com/SepidehPashayan/Belladonna"><picture>
+<a href="https://t.me/Sepid_pasha"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
-  <img src="profile/cards/link-4-light.svg" alt="Belladonna" width="23%">
+  <img src="profile/cards/link-4-light.svg" alt="Telegram" width="23%">
 </picture></a>
 
 <br/>
